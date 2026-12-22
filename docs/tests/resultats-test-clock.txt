@@ -1,0 +1,1 @@
+PASS recul simulé de date/heure, vente et dépense refusées sans perte du ticket, reprise après correction.

@@ -1,0 +1,8 @@
+C++17 / Win32 / GDI+ / SQLite. Compilateur de l'essai: llvm-mingw 20261215 msvcrt.
+À partir du dossier Source, copier assets depuis SHAWARMA213-B020 à côté du répertoire src.
+i686-w64-mingw32-clang -O2 -D_WIN32_WINNT=0x0601 -DSQLITE_THREADSAFE=1 -DSQLITE_OMIT_LOAD_EXTENSION -c sqlite/sqlite3.c -o sqlite-x86.o
+i686-w64-mingw32-windres src/app.rc -O coff -o app-res.o
+i686-w64-mingw32-clang++ -std=c++17 -O2 -D_WIN32_WINNT=0x0601 -I sqlite -municode -mwindows -static src/windows.cpp sqlite-x86.o app-res.o -o Caisse213-B020.exe -lgdiplus -lshell32 -lole32 -luser32 -lgdi32 -ladvapi32 -lbcrypt -lcomdlg32 -lwinspool
+Tests Linux (libsqlite3 système): g++ -std=c++17 -O2 tests/test.cpp -Wl,-l:libsqlite3.so.0 -lcrypto -o tests/test-caisse && ./tests/test-caisse
+SQLite est dans le domaine public : https://sqlite.org/copyright.html
+i686-w64-mingw32-clang++ -std=c++17 -O2 -D_WIN32_WINNT=0x0601 -municode -mwindows -static src/drawer_bridge.cpp -o Drawer213-Bridge.exe -lbcrypt -lshell32

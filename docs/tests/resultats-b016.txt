@@ -1,0 +1,2 @@
+Build 016 : logo thermique monochrome inspecté visuellement; EXE x86 et Setup compilés.
+Test matériel et rendu réel à effectuer.

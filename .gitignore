@@ -1,0 +1,28 @@
+# Local build output
+/Source/*.o
+/Source/*.exe
+/Source/livraison/
+/Source/tests/test-caisse
+/Source/tests/bin/
+*.obj
+*.pdb
+*.ilk
+*.dll
+# Never commit customer/shop data, exports, accounts, or credentials
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.bak
+*.backup
+*.key
+*.pem
+*.pfx
+*.p12
+.env
+.env.*
+*.log
+Sauvegardes/
+Exports/

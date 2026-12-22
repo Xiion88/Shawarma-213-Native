@@ -1,0 +1,1 @@
+PASS conversions kg/L, réception directe, pack 100 unités, montants payés, entrée/sortie et historique, 12 commandes en attente, reprise/annulation sans fausse vente.

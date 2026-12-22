@@ -1,0 +1,3 @@
+Build 017 : EXE x86 et Setup compilés.
+Ticket 5 imprimé réellement en B016 et photographié; résultat correct 2500 DA.
+Aperçu B017 validé par utilisateur. Test physique B017 restant.

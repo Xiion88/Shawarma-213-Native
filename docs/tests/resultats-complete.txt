@@ -1,0 +1,1 @@
+PASS prix historiques, pack fixe, recettes et boissons, déduction unique, désactivation sans perte, sauvegarde/restauration validées et sauvegarde de sécurité.

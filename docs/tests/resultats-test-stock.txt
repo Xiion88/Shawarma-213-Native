@@ -1,0 +1,1 @@
+PASS achat multi-lignes, conversion fardeau, doublon, crédit/règlement, consommation/perte, vente boisson atomique, attente, numéros séquentiels, aucune vente dupliquée.

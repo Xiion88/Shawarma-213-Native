@@ -1,0 +1,1 @@
+PASS création admin, PBKDF2/sel, mots de passe distincts, login erroné, vendeur sans privilèges, vente attribuée, désactivation, réinitialisation et persistance.

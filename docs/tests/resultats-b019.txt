@@ -1,0 +1,3 @@
+Build 019 : tests Linux changement mot de passe et nom vendeur : OK.
+Mot de passe précédent refusé, nouveau accepté; droits vendeur contrôlés.
+EXE x86 et Setup NSIS compilés. Validation UI Windows restante.

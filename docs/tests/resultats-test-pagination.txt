@@ -1,0 +1,1 @@
+PASS journal paginé, détail direct, 30 tickets conservés et numéros stables.

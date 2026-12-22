@@ -1,0 +1,24 @@
+#pragma code_page(65001)
+1 ICON "assets/logo.ico"
+1 VERSIONINFO
+ FILEVERSION 1,0,0,20
+ PRODUCTVERSION 1,0,0,20
+ FILEOS 0x40004
+ FILETYPE 0x1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040c04b0"
+  BEGIN
+   VALUE "FileDescription", "SHAWARMA +213"
+   VALUE "FileVersion", "1.0.0.20"
+   VALUE "LegalCopyright", "© OUADAH BENSLAH NASSIM"
+   VALUE "ProductName", "SHAWARMA +213"
+   VALUE "ProductVersion", "1.0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x040c, 1200
+ END
+END

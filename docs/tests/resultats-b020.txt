@@ -1,0 +1,4 @@
+B020 : production indépendante, aucun ticket de test, 21 produits 11300 DA, panier 1550 DA, rejet base test : OK.
+Mot de passe Admin et nom vendeur : OK.
+EXE PE32 et Setup NSIS compilés.
+Validation terrain B020 nécessaire; tiroir non validé, désactivé.

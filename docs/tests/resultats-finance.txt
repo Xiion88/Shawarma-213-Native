@@ -1,0 +1,1 @@
+PASS bidons 4 x 5 L, coût FIFO, dépenses caisse/hors caisse, règlement sans double coût, clôture, écart -10 DA, bilans par date indépendants.

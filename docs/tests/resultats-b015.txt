@@ -1,0 +1,4 @@
+Build 015 : EXE Windows x86 et Setup NSIS compilés.
+Rendu thermique : mesure de largeur/hauteur GDI, demande DEVMODE de longueur, refus de page trop courte.
+Test physique du build 014 prouve communication USB, mais rognage gauche constaté.
+Validation visuelle du build 015 à faire sur imprimante.

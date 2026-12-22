@@ -1,0 +1,4 @@
+Build 018 : test Linux du mode Vendeur direct et accès Admin protégé : OK.
+Mot de passe erroné refusé, opérations sensibles interdites au Vendeur, ticket sauvegardé et restauration : OK.
+Compilation EXE PE32 et Setup NSIS réussies.
+Test final Windows et tiroir restant.

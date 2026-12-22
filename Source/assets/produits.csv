@@ -1,0 +1,22 @@
+﻿id;nom;categorie;prix_DA;image
+M001;Sandwich shawarma;Sandwichs & Tacos;350;02-Assets/pics/1.jpg
+M002;Chicken Cheese;Sandwichs & Tacos;400;02-Assets/pics/2.jpg
+M003;Sandwich shawarma double;Sandwichs & Tacos;450;02-Assets/pics/3.jpg
+M004;Chicken Cheese Double;Sandwichs & Tacos;550;02-Assets/pics/4.jpg
+M005;Tacos shawarma;Sandwichs & Tacos;550;02-Assets/pics/5.jpg
+M006;Tacos M;Sandwichs & Tacos;650;02-Assets/pics/6.jpg
+M007;Tacos crispy;Sandwichs & Tacos;600;02-Assets/pics/7.jpg
+M008;Tacos mixte;Sandwichs & Tacos;700;02-Assets/pics/8.jpg
+M009;Poutine crispy;Poutines;450;02-Assets/pics/9.jpg
+M010;Poutine shawarma;Poutines;550;02-Assets/pics/10.jpg
+M011;Box Kentucky 4 pièces;Box & Plats;500;02-Assets/pics/11.jpg
+M012;Plat shawarma Arabia;Box & Plats;600;02-Assets/pics/12.jpg
+M013;Plat mixte;Box & Plats;700;02-Assets/pics/13.jpg
+M014;Box Kentucky 8 pièces;Box & Plats;900;02-Assets/pics/14.jpg
+M015;Plat shawarma moyen (2 pers.);Box & Plats;1000;02-Assets/pics/15.jpg
+M016;Grand plat (4 pers.);Box & Plats;1800;02-Assets/pics/16.jpg
+M017;Sauce toumia;Suppléments & Boissons;50;02-Assets/pics/17.jpg
+M018;Salade;Suppléments & Boissons;100;02-Assets/pics/18.jpg
+M019;Frites;Suppléments & Boissons;150;02-Assets/pics/19.jpg
+M020;Canettes;Suppléments & Boissons;100;02-Assets/pics/20.jpg
+M021;Boissons 1L;Suppléments & Boissons;150;02-Assets/pics/21.jpg
