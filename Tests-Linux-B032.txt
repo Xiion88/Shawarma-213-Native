@@ -1,0 +1,29 @@
+B032 — 21 exécutables de test C++17 réussis sur Linux avec SQLite système.
+Le test de migration utilise une base B024 synthétique (vente 350, attente 100).
+Test B032 : arrêt sans destructeurs après réservation, reprise, ajout, échecs
+SQLite simulés par RAISE(ABORT) à la préparation et à la confirmation,
+paiement idempotent, contrôles vendeur, reprise manuelle et double confirmation.
+Le test historique de charge a validé 3 000 ventes pour 1 950 000 DA.
+Les tests Linux ne pilotent ni Win32 ni une imprimante réelle.
+Résultats (0 = succès)
+tests/test-admin-password.cpp 0
+tests/test-b003.cpp 0
+tests/test-b021-tacos.cpp 0
+tests/test-b023.cpp 0
+tests/test-b024-reset.cpp 0
+tests/test-b025-migration.cpp 0
+tests/test-b025-recipe.cpp 0
+tests/test-b025.cpp 0
+tests/test-b026-format.cpp 0
+tests/test-b031-print.cpp 0
+tests/test-b032-kitchen.cpp 0
+tests/test-clock.cpp 0
+tests/test-complete.cpp 0
+tests/test-finance.cpp 0
+tests/test-local.cpp 0
+tests/test-pagination.cpp 0
+tests/test-production.cpp 0
+tests/test-settings.cpp 0
+tests/test-stock.cpp 0
+tests/test-users.cpp 0
+tests/test.cpp 0
